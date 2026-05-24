@@ -12,6 +12,9 @@ const router = createBrowserRouter([
         element: <ListUsers />
     }
 
-])
+],
+    {
+    basename: '/pet-registrator' // 👈 Adicionamos essa configuração aqui!
+    })
 
 export default router
